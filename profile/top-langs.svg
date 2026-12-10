@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="170" viewBox="0 0 495 170" role="img" aria-labelledby="title desc">
+<title id="title">Most-Used Programming Languages</title>
+<desc id="desc">Language usage will be calculated from your repositories.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b2a"/><stop offset="1" stop-color="#151923"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00c9a7"/><stop offset="1" stop-color="#00c9a7"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="493" height="168" rx="13" fill="url(#bg)" stroke="#343849"/>
+<rect x="24" y="24" width="5" height="122" rx="2.5" fill="url(#line)"/>
+<text x="48" y="48" fill="#e6edf3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Most-Used Programming Languages</text>
+<text x="48" y="86" fill="#00c9a7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Waiting for first workflow run</text>
+<text x="48" y="116" fill="#9da8bd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Language usage will be calculated from your repositories.</text>
+<text x="48" y="149" fill="#667085" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">This placeholder is replaced by GitHub Actions after the first successful run.</text>
+</svg>
